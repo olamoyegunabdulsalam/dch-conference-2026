@@ -1,10 +1,4 @@
-// ── Central content file ────────────────────────────────────────────
-// Update conference copy, dates, speakers, and links here.
-// Nothing else in the codebase should need to change when this file
-// is edited.
-
-// TODO: Replace with the real Google Form (or other registration) URL.
-export const REGISTRATION_URL = "YOUR_GOOGLE_FORM_URL";
+export const REGISTRATION_URL = "https://forms.gle/VKhqNrLzjGArcd7V6";
 
 export const CONFERENCE = {
   eyebrow: "DCH CONFERENCE 2026",
@@ -13,7 +7,7 @@ export const CONFERENCE = {
   subtitle: "Positioning Yourself to Get Hired",
   description:
     "Get ready for two days of practical conversations, career insights, and everything you need to become INTERVIEW READY.",
-  dateShort: "16th – 17th September 2026",
+  dateShort: "18th – 19th September 2026",
   format: "Online Event",
   platform: "Google Meet",
   organization: "David Career Hub (DCH)",
@@ -36,27 +30,27 @@ export const SPEAKERS = [
     name: "Funmilayo Tumule",
     role: "YourFavoriteHR",
     subrole: "Founder, Favorite Brand Academy",
-    tag: null,
-    image: null, // TODO: replace with real speaker photo
-    linkedin: "#",
+    tag: "SPEAKER",
+    image: "images/funmilayo.jpg",
+    linkedin: "https://www.linkedin.com/in/funmilayotumule/",
   },
   {
     id: "adedoyin",
     name: "Adedoyin A. Nathaniel, MBA, SPHRi",
     role: "HR Professional",
     subrole: null,
-    tag: null,
-    image: null, // TODO: replace with real speaker photo
-    linkedin: "#",
+    tag: "SPEAKER",
+    image: "images/adedoyin.jpg",
+    linkedin: "https://www.linkedin.com/in/nathaniel-adedoyin-b544b6107/",
   },
   {
     id: "elishama",
     name: "Elishama Daramola",
-    role: null,
+    role: "Copy Catalyst",
     subrole: null,
     tag: "MODERATOR",
-    image: null, // TODO: replace with real speaker photo
-    linkedin: "#",
+    image: "images/daramola.jpg",
+    linkedin: "https://www.linkedin.com/in/elishama-copycatalyst/",
   },
   {
     id: "edafe",
@@ -64,8 +58,8 @@ export const SPEAKERS = [
     role: "King of CV",
     subrole: null,
     tag: "HOST",
-    image: null, // TODO: replace with real speaker photo
-    linkedin: "#",
+    image: "images/david.jpg",
+    linkedin: "https://www.linkedin.com/in/edafe-david/",
   },
 ];
 
@@ -190,15 +184,12 @@ export const ABOUT_PAGE = {
 };
 
 export const SOCIAL_LINKS = [
-  { icon: "FaLinkedinIn", label: "LinkedIn", href: "#" },
-  { icon: "FaInstagram", label: "Instagram", href: "#" },
-  { icon: "FaXTwitter", label: "X (Twitter)", href: "#" },
-  { icon: "FaYoutube", label: "YouTube", href: "#" },
+  { icon: "FaLinkedinIn", label: "LinkedIn", href: "https://www.linkedin.com/company/david-career-hub-dch/" },
+  { icon: "FaFacebook", label: "Facebook", href: "https://www.facebook.com/people/David-Career-Hub-DCH/61591792501680/" },
 ];
 
 export const CONTACT = {
-  // TODO: Replace with the organizer's official contact details.
-  email: "hello@davidcareerhub.com",
-  phone: "+234 800 000 0000",
+  email: "careerhubdavid@gmail.com",
+  phone: "+234 906 524 7921",
   location: "Nigeria",
 };

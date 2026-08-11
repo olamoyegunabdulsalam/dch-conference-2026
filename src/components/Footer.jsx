@@ -1,9 +1,7 @@
 import { Link } from "react-router-dom";
 import {
   FaLinkedinIn,
-  FaInstagram,
-  FaXTwitter,
-  FaYoutube,
+  FaFacebook,
 } from "react-icons/fa6";
 import { FiMail, FiPhone, FiMapPin, FiArrowRight } from "react-icons/fi";
 import Logo from "./ui/Logo";
@@ -15,7 +13,7 @@ import {
   REGISTRATION_URL,
 } from "../data/conferenceData";
 
-const SOCIAL_ICONS = { FaLinkedinIn, FaInstagram, FaXTwitter, FaYoutube };
+const SOCIAL_ICONS = { FaLinkedinIn, FaFacebook };
 
 export default function Footer() {
   const quickLinks = NAV_LINKS.slice(0, 6);
