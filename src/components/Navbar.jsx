@@ -30,7 +30,7 @@ export default function Navbar() {
 
         <a
           href={REGISTRATION_URL}
-          className="hidden rounded-lg bg-blue px-5 py-2.5 text-sm font-semibold text-white shadow-[0_0_0_0_rgba(21,94,239,0.4)] transition-all duration-200 hover:bg-bright-blue hover:shadow-[0_0_20px_2px_rgba(21,94,239,0.4)] lg:inline-block"
+          className="hidden rounded-lg bg-green px-5 py-2.5 text-sm font-semibold text-white shadow-[0_0_0_0_rgba(22,163,74,0.4)] transition-all duration-200 hover:bg-green-dark lg:inline-block"
         >
           Register Now
         </a>
@@ -43,7 +43,11 @@ export default function Navbar() {
           aria-expanded={isOpen}
           className="flex h-9 w-9 items-center justify-center rounded-md text-white lg:hidden"
         >
-          {isOpen ? <FiX className="text-2xl" /> : <FiMenu className="text-2xl" />}
+          {isOpen ? (
+            <FiX className="text-2xl" />
+          ) : (
+            <FiMenu className="text-2xl" />
+          )}
         </button>
       </nav>
 
@@ -69,7 +73,7 @@ export default function Navbar() {
             <a
               href={REGISTRATION_URL}
               onClick={handleLinkClick}
-              className="block rounded-lg bg-blue px-5 py-3 text-center text-sm font-semibold text-white"
+              className="block rounded-lg bg-green px-5 py-3 text-center text-sm font-semibold text-white transition-colors duration-200 hover:bg-green-dark"
             >
               Register Now
             </a>

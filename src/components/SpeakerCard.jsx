@@ -4,7 +4,6 @@ import useInView from "../hooks/useInView";
 
 export default function SpeakerCard({ speaker, index }) {
   const [ref, isInView] = useInView();
-  const isGreen = index % 2 === 1;
 
   return (
     <div
@@ -29,7 +28,7 @@ export default function SpeakerCard({ speaker, index }) {
         )}
 
         {speaker.tag && (
-          <span className="absolute left-3 top-3 rounded-full bg-navy/90 px-3 py-1 text-[10px] font-bold uppercase tracking-wide text-white">
+          <span className="absolute left-3 top-3 rounded-full bg-light-green px-3 py-1 text-[10px] font-bold uppercase tracking-wide text-green">
             {speaker.tag}
           </span>
         )}
@@ -41,7 +40,7 @@ export default function SpeakerCard({ speaker, index }) {
         </h3>
         {speaker.role && (
           <p
-            className={`mt-1 text-sm font-medium ${isGreen ? "text-green-dark" : "text-blue"}`}
+            className="mt-1 text-sm font-medium text-blue"
           >
             {speaker.role}
           </p>
@@ -53,7 +52,7 @@ export default function SpeakerCard({ speaker, index }) {
         <a
           href={speaker.linkedin}
           aria-label={`${speaker.name} on LinkedIn`}
-          className={`mt-3 inline-flex h-8 w-8 items-center justify-center rounded-full transition-colors duration-200 ${isGreen ? "bg-light-green text-green-dark hover:bg-green hover:text-white" : "bg-light-blue text-blue hover:bg-blue hover:text-white"}`}
+          className="mt-3 inline-flex h-8 w-8 items-center justify-center rounded-full transition-colors duration-200 bg-light-blue text-blue hover:bg-blue hover:text-white"
         >
           <FaLinkedinIn className="text-sm" aria-hidden="true" />
         </a>

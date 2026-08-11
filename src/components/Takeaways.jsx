@@ -1,4 +1,10 @@
-import { FiBookOpen, FiUsers, FiTrendingUp, FiCompass, FiTarget } from "react-icons/fi";
+import {
+  FiBookOpen,
+  FiUsers,
+  FiTrendingUp,
+  FiCompass,
+  FiTarget,
+} from "react-icons/fi";
 import { TAKEAWAYS } from "../data/conferenceData";
 import useInView from "../hooks/useInView";
 
@@ -11,9 +17,15 @@ export default function Takeaways() {
     <section id="expect" className="bg-navy py-20 sm:py-24">
       <div className="mx-auto max-w-7xl px-5 sm:px-6 lg:px-8">
         <div className="mx-auto max-w-2xl text-center">
-          <span className="text-xs font-bold uppercase tracking-[0.2em] text-blue">{eyebrow}</span>
-          <h2 className="mt-3 font-display text-3xl font-extrabold text-white sm:text-4xl">{title}</h2>
-          <p className="mt-4 text-[15px] leading-relaxed text-white/60 sm:text-base">{description}</p>
+          <span className="text-xs font-bold uppercase tracking-[0.2em] text-green">
+            {eyebrow}
+          </span>
+          <h2 className="mt-3 font-display text-3xl font-extrabold text-white sm:text-4xl">
+            {title}
+          </h2>
+          <p className="mt-4 text-[15px] leading-relaxed text-white/60 sm:text-base">
+            {description}
+          </p>
         </div>
 
         <div className="mt-14 grid grid-cols-1 gap-5 sm:grid-cols-2 lg:grid-cols-5">
@@ -29,8 +41,7 @@ export default function Takeaways() {
 function TakeawayCard({ item, index }) {
   const [ref, isInView] = useInView();
   const Icon = ICONS[item.icon];
-  // Last card (Position) gets the green accent — ties to the logo's growth motif.
-  const isGreen = index === 4;
+  const isGreen = index == 1 || index == 3;
 
   return (
     <div
@@ -48,7 +59,9 @@ function TakeawayCard({ item, index }) {
         <Icon aria-hidden="true" />
       </span>
       <h3 className="mt-5 text-base font-bold text-white">{item.label}</h3>
-      <p className="mt-2 text-sm leading-relaxed text-white/55">{item.description}</p>
+      <p className="mt-2 text-sm leading-relaxed text-white/55">
+        {item.description}
+      </p>
     </div>
   );
 }

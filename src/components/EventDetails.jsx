@@ -1,4 +1,10 @@
-import { FiCalendar, FiMonitor, FiVideo, FiArrowRight } from "react-icons/fi";
+import {
+  FiCalendar,
+  FiCheckCircle,
+  FiMonitor,
+  FiVideo,
+  FiArrowRight,
+} from "react-icons/fi";
 import { CONFERENCE, REGISTRATION_URL } from "../data/conferenceData";
 
 export default function EventDetails() {
@@ -17,7 +23,6 @@ export default function EventDetails() {
           <DetailRow
             icon={<FiMonitor aria-hidden="true" />}
             text={CONFERENCE.format}
-            isGreen
           />
           <DetailRow
             icon={<FiVideo aria-hidden="true" />}
@@ -27,7 +32,7 @@ export default function EventDetails() {
 
         <a
           href={REGISTRATION_URL}
-          className="mt-6 flex w-full items-center justify-center gap-2 rounded-lg bg-blue px-6 py-3.5 text-sm font-semibold text-white transition-all duration-200 hover:bg-bright-blue hover:shadow-[0_0_20px_2px_rgba(21,94,239,0.3)]"
+          className="mt-6 flex w-full items-center justify-center gap-2 rounded-lg bg-green px-6 py-3.5 text-sm font-semibold text-white transition-all duration-200 hover:bg-green-dark hover:shadow-[0_0_20px_2px_rgba(21,94,239,0.3)]"
         >
           Register Now <FiArrowRight aria-hidden="true" />
         </a>

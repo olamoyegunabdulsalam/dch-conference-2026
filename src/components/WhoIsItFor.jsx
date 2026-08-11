@@ -9,14 +9,14 @@ export default function WhoIsItFor() {
     <section id="who" className="bg-white py-20 sm:py-24">
       <div className="mx-auto max-w-6xl px-5 sm:px-6 lg:px-8">
         <div className="text-center">
-          <span className="text-xs font-bold uppercase tracking-[0.2em] text-blue">
+          <span className="text-xs font-bold uppercase tracking-[0.2em] text-green">
             {eyebrow}
           </span>
           <h2 className="mt-3 font-display text-3xl font-extrabold text-navy sm:text-4xl">
             {title}
           </h2>
           <span
-            className="mx-auto mt-4 block h-1 w-14 rounded-full bg-green"
+            className="mx-auto mt-4 block h-1 w-14 rounded-full bg-blue"
             aria-hidden="true"
           />
         </div>
@@ -65,7 +65,9 @@ function PersonaCard({ persona, index }) {
       } ${isInView ? "translate-y-0 opacity-100" : "translate-y-6 opacity-0"}`}
       style={{ transitionDelay: isInView ? `${index * 100}ms` : "0ms" }}
     >
-      <h3 className="text-base font-bold text-navy">{persona.label}</h3>
+      <h3 className="flex items-center justify-center gap-2 text-base font-bold text-navy">
+        {persona.label}
+      </h3>
       <p className="mt-2 text-sm text-slate-500">{persona.description}</p>
     </div>
   );

@@ -141,8 +141,8 @@ export const SCHEDULE = {
   eyebrow: "Schedule",
   title: "Two Days of Practical Conversations",
   days: [
-    { label: "Day 1", date: "16th September 2026" },
-    { label: "Day 2", date: "17th September 2026" },
+    { label: "Day 1", date: "18th September 2026" },
+    { label: "Day 2", date: "19th September 2026" },
   ],
   formats: [
     "Keynote Sessions",
@@ -152,7 +152,6 @@ export const SCHEDULE = {
     "Interactive Sessions",
     "Career-Focused Discussions",
   ],
-  note: "Full session-by-session agenda will be shared closer to the event.",
 };
 
 export const ABOUT_DCH = {

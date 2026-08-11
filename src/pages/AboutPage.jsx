@@ -18,15 +18,15 @@ export default function AboutPage() {
           >
             <FiArrowLeft aria-hidden="true" /> Back to Home
           </Link>
-          <span className="mt-6 block text-xs font-bold uppercase tracking-[0.2em] text-blue">
+          <span className="mt-6 block text-xs font-bold uppercase tracking-[0.2em] text-green">
             Our Story
           </span>
           <h1 className="mt-3 font-display text-3xl font-extrabold text-white sm:text-5xl">
             About David Career Hub
           </h1>
           <p className="mx-auto mt-4 max-w-xl text-[15px] leading-relaxed text-white/60 sm:text-base">
-            Where talent meets opportunity — the story behind David Career Hub
-            and the mission it was built on.
+            Where talent meets opportunity the story
+            behind David Career Hub and the mission it was built on.
           </p>
         </div>
       </section>
@@ -44,9 +44,13 @@ export default function AboutPage() {
           </p>
           <a
             href={REGISTRATION_URL}
-            className="mt-6 inline-flex items-center gap-2 rounded-lg bg-blue px-6 py-3.5 text-sm font-semibold text-white transition-all duration-200 hover:bg-bright-blue hover:shadow-[0_0_20px_2px_rgba(21,94,239,0.3)]"
+            className="group mt-6 inline-flex items-center gap-2 rounded-lg bg-green px-6 py-3.5 text-sm font-semibold text-white transition-all duration-200 hover:bg-green-dark hover:shadow-[0_0_20px_2px_rgba(22,163,74,0.3)]"
           >
-            Register Now <FiArrowRight aria-hidden="true" />
+            Register for Free{" "}
+            <FiArrowRight
+              className="transition-transform duration-200 group-hover:translate-x-1"
+              aria-hidden="true"
+            />
           </a>
         </div>
       </section>
@@ -103,3 +107,4 @@ function AboutSection({ data }) {
     </section>
   );
 }
+

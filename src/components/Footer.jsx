@@ -1,8 +1,5 @@
 import { Link } from "react-router-dom";
-import {
-  FaLinkedinIn,
-  FaFacebook,
-} from "react-icons/fa6";
+import { FaLinkedinIn, FaFacebook } from "react-icons/fa6";
 import { FiMail, FiPhone, FiMapPin, FiArrowRight } from "react-icons/fi";
 import Logo from "./ui/Logo";
 import {
@@ -64,7 +61,7 @@ export default function Footer() {
               <li>
                 <Link
                   to="/about"
-                  className="text-sm text-white/55 transition-colors hover:text-white"
+                  className="text-sm text-white/55 transition-colors duration-200 hover:text-green"
                 >
                   About DCH (Full Story)
                 </Link>
@@ -109,7 +106,7 @@ export default function Footer() {
             </p>
             <a
               href={REGISTRATION_URL}
-              className="mt-4 inline-flex items-center gap-2 rounded-lg bg-blue px-5 py-2.5 text-sm font-semibold text-white transition-colors duration-200 hover:bg-bright-blue"
+              className="mt-4 inline-flex items-center gap-2 rounded-lg bg-green px-5 py-2.5 text-sm font-semibold text-white transition-all duration-200 hover:bg-green-dark"
             >
               Register Now <FiArrowRight aria-hidden="true" />
             </a>

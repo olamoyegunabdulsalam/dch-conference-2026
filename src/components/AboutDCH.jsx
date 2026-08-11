@@ -11,8 +11,8 @@ export default function AboutDCH() {
       <h2 className="mt-3 font-display text-2xl font-extrabold text-navy sm:text-3xl">
         {ABOUT_DCH.heading}
       </h2>
-      <p className="mt-2 text-sm font-semibold text-green-dark">
-        {ABOUT_DCH.tagline}
+      <p className="mt-2 text-sm font-semibold text-navy">
+        Where Talent Meets Opportunities
       </p>
       <p className="mt-4 max-w-lg text-[15px] leading-relaxed text-slate-600">
         {ABOUT_DCH.description}
@@ -20,7 +20,7 @@ export default function AboutDCH() {
 
       <Link
         to="/about"
-        className="mt-6 inline-flex items-center gap-2 rounded-lg border border-green/30 px-6 py-3 text-sm font-semibold text-green-dark transition-colors duration-200 hover:bg-light-green"
+        className="mt-6 inline-flex items-center gap-2 rounded-lg border border-blue/30 px-6 py-3 text-sm font-semibold text-blue transition-colors duration-200 hover:bg-light-green"
       >
         Learn More About DCH <FiArrowRight aria-hidden="true" />
       </Link>

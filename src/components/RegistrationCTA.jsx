@@ -23,20 +23,26 @@ export default function RegistrationCTA() {
               <FiCheckCircle aria-hidden="true" />
             </span>
             <h2 className="font-display text-2xl font-extrabold leading-snug text-white sm:text-3xl">
-              Ready to become <span className="text-blue">INTERVIEW READY?</span>
+              Ready to become{" "}
+              <span className="text-blue">INTERVIEW READY?</span>
             </h2>
           </div>
 
           <p className="max-w-md text-sm leading-relaxed text-white/65">
-            Join hundreds of ambitious individuals for two days of practical conversations, career
-            insights, and everything you need to position yourself to get hired.
+            Join hundreds of ambitious individuals for two days of practical
+            conversations, career insights, and everything you need to position
+            yourself to get hired.
           </p>
 
           <a
             href={REGISTRATION_URL}
-            className="inline-flex shrink-0 items-center gap-2 rounded-lg bg-white px-6 py-3.5 text-sm font-semibold text-navy transition-transform duration-200 hover:scale-[1.03]"
+            className="group inline-flex shrink-0 items-center gap-2 rounded-lg bg-green px-6 py-3.5 text-sm font-semibold text-white transition-all duration-200 hover:bg-green-dark hover:shadow-[0_0_18px_2px_rgba(22,163,74,0.25)]"
           >
-            Register Now <FiArrowRight aria-hidden="true" />
+            Register for Free{" "}
+            <FiArrowRight
+              className="transition-transform duration-200 group-hover:translate-x-1"
+              aria-hidden="true"
+            />
           </a>
         </div>
       </div>

@@ -1,12 +1,16 @@
-import { FiCalendar, FiMonitor, FiVideo, FiArrowRight, FiArrowDown } from "react-icons/fi";
+import {
+  FiCalendar,
+  FiCheckCircle,
+  FiMonitor,
+  FiVideo,
+  FiArrowRight,
+  FiArrowDown,
+} from "react-icons/fi";
 import { CONFERENCE, REGISTRATION_URL } from "../data/conferenceData";
 
 export default function Hero() {
   return (
-    <section
-      id="home"
-      className="relative overflow-hidden bg-navy"
-    >
+    <section id="home" className="relative overflow-hidden bg-navy">
       {/* Ambient background glow — decorative only */}
       <div
         aria-hidden="true"
@@ -35,7 +39,9 @@ export default function Hero() {
             </span>
           </h1>
 
-          <p className="mt-5 text-lg font-semibold text-white sm:text-xl">{CONFERENCE.subtitle}</p>
+          <p className="mt-5 text-lg font-semibold text-white sm:text-xl">
+            {CONFERENCE.subtitle}
+          </p>
 
           <p className="mt-4 max-w-lg text-[15px] leading-relaxed text-white/60 sm:text-base">
             {CONFERENCE.description}
@@ -44,9 +50,13 @@ export default function Hero() {
           <div className="mt-8 flex flex-wrap items-center gap-4">
             <a
               href={REGISTRATION_URL}
-              className="inline-flex items-center gap-2 rounded-lg bg-blue px-6 py-3.5 text-sm font-semibold text-white transition-all duration-200 hover:bg-bright-blue hover:shadow-[0_0_24px_2px_rgba(21,94,239,0.45)] active:scale-[0.98]"
+              className="group inline-flex items-center gap-2 rounded-lg bg-green px-6 py-3.5 text-sm font-semibold text-white transition-all duration-200 hover:bg-green-dark hover:shadow-[0_0_24px_2px_rgba(22,163,74,0.35)] active:scale-[0.98]"
             >
-              Register Now <FiArrowRight aria-hidden="true" />
+              Register for Free{" "}
+              <FiArrowRight
+                className="transition-transform duration-200 group-hover:translate-x-1"
+                aria-hidden="true"
+              />
             </a>
             <a
               href="#expect"
@@ -58,13 +68,20 @@ export default function Hero() {
 
           {/* Event info strip */}
           <div className="mt-10 grid grid-cols-1 gap-4 rounded-2xl border border-white/10 bg-white/[0.03] p-5 sm:grid-cols-3 sm:gap-2 sm:p-4">
-            <InfoItem icon={<FiCalendar aria-hidden="true" />} text={CONFERENCE.dateShort} />
+            <InfoItem
+              icon={<FiCalendar aria-hidden="true" />}
+              text={CONFERENCE.dateShort}
+            />
             <InfoItem
               icon={<FiMonitor aria-hidden="true" />}
               text={CONFERENCE.format}
               divider
             />
-            <InfoItem icon={<FiVideo aria-hidden="true" />} text={CONFERENCE.platform} divider />
+            <InfoItem
+              icon={<FiVideo aria-hidden="true" />}
+              text={CONFERENCE.platform}
+              divider
+            />
           </div>
         </div>
 
@@ -82,10 +99,15 @@ export default function Hero() {
             </div>
 
             {/* Audience silhouette row */}
-            <div aria-hidden="true" className="absolute inset-x-0 bottom-0 h-1/3 bg-gradient-to-t from-black/70 to-transparent" />
+            <div
+              aria-hidden="true"
+              className="absolute inset-x-0 bottom-0 h-1/3 bg-gradient-to-t from-black/70 to-transparent"
+            />
 
             <div className="relative flex h-full flex-col items-center justify-center px-8 text-center">
-              <span className="text-xs font-semibold uppercase tracking-[0.3em] text-white/50">DCH</span>
+              <span className="text-xs font-semibold uppercase tracking-[0.3em] text-white/50">
+                DCH
+              </span>
               <span className="mt-2 font-display text-3xl font-extrabold uppercase leading-tight text-white sm:text-4xl">
                 Conference
               </span>
@@ -120,7 +142,7 @@ function InfoItem({ icon, text, divider }) {
         divider ? "sm:border-l sm:border-white/10" : ""
       }`}
     >
-      <span className="flex h-8 w-8 shrink-0 items-center justify-center rounded-md bg-blue/15 text-base text-blue">
+      <span className="flex h-8 w-8 shrink-0 items-center justify-center rounded-md bg-light-blue text-blue text-base ">
         {icon}
       </span>
       <span className="text-sm font-medium text-white/85">{text}</span>

@@ -14,7 +14,7 @@ export default function Schedule() {
           isInView ? "translate-y-0 opacity-100" : "translate-y-6 opacity-0"
         }`}
       >
-        <span className="text-xs font-bold uppercase tracking-[0.2em] text-blue">
+        <span className="text-xs font-bold uppercase tracking-[0.2em] text-green">
           {eyebrow}
         </span>
         <h2 className="mt-3 font-display text-3xl font-extrabold text-navy sm:text-4xl">
@@ -51,7 +51,6 @@ export default function Schedule() {
           ))}
         </div>
 
-        <p className="mt-6 text-sm text-slate-400">{note}</p>
       </div>
     </section>
   );
