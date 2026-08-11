@@ -159,7 +159,7 @@ export const ABOUT_DCH = {
   heading: "David Career Hub (DCH)",
   tagline: "Where Talent Meets Opportunities.",
   description:
-    "David Career Hub (DCH) is a community committed to helping individuals grow, connect and access opportunities that advance their careers.",
+    "David Career Hub (DCH) is a career development and professional growth platform created to help students, graduates, job seekers, and professionals position themselves for meaningful career opportunities.",
 };
 
 export const ABOUT_PAGE = {

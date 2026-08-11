@@ -105,7 +105,7 @@ export default function Hero() {
             />
 
             <div className="relative flex h-full flex-col items-center justify-center px-8 text-center">
-              <span className="text-xs font-semibold uppercase tracking-[0.3em] text-white/50">
+              <span className="text-2xl font-semibold uppercase tracking-[0.3em] text-white/50">
                 DCH
               </span>
               <span className="mt-2 font-display text-3xl font-extrabold uppercase leading-tight text-white sm:text-4xl">
