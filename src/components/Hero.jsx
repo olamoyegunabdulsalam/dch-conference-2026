@@ -16,6 +16,10 @@ export default function Hero() {
         aria-hidden="true"
         className="pointer-events-none absolute -bottom-32 -right-20 h-[420px] w-[420px] rounded-full bg-bright-blue/10 blur-[120px]"
       />
+      <div
+        aria-hidden="true"
+        className="pointer-events-none absolute bottom-10 left-[8%] h-[260px] w-[260px] rounded-full bg-green/10 blur-[110px]"
+      />
 
       <div className="relative mx-auto grid max-w-7xl grid-cols-1 items-center gap-12 px-5 py-16 sm:px-6 md:py-20 lg:grid-cols-2 lg:gap-10 lg:px-8 lg:py-28">
         {/* Left column — copy */}
@@ -94,7 +98,7 @@ export default function Hero() {
           {/* Save the date badge */}
           <div
             aria-hidden="false"
-            className="animate-float absolute -bottom-6 -left-4 flex h-28 w-28 rotate-[-8deg] flex-col items-center justify-center rounded-full border-2 border-dashed border-white/40 bg-blue text-center shadow-xl sm:h-32 sm:w-32"
+            className="animate-float absolute -bottom-6 -left-4 flex h-28 w-28 rotate-[-8deg] flex-col items-center justify-center rounded-full border-2 border-dashed border-green/70 bg-blue text-center shadow-xl sm:h-32 sm:w-32"
           >
             <span className="font-display text-[11px] font-bold uppercase leading-tight text-white sm:text-xs">
               Save

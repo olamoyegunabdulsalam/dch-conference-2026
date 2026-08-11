@@ -4,6 +4,7 @@ import useInView from "../hooks/useInView";
 
 export default function SpeakerCard({ speaker, index }) {
   const [ref, isInView] = useInView();
+  const isGreen = index % 2 === 1;
 
   return (
     <div
@@ -35,14 +36,24 @@ export default function SpeakerCard({ speaker, index }) {
       </div>
 
       <div className="p-5">
-        <h3 className="text-[15px] font-bold leading-snug text-navy">{speaker.name}</h3>
-        {speaker.role && <p className="mt-1 text-sm font-medium text-blue">{speaker.role}</p>}
-        {speaker.subrole && <p className="mt-0.5 text-xs text-slate-500">{speaker.subrole}</p>}
+        <h3 className="text-[15px] font-bold leading-snug text-navy">
+          {speaker.name}
+        </h3>
+        {speaker.role && (
+          <p
+            className={`mt-1 text-sm font-medium ${isGreen ? "text-green-dark" : "text-blue"}`}
+          >
+            {speaker.role}
+          </p>
+        )}
+        {speaker.subrole && (
+          <p className="mt-0.5 text-xs text-slate-500">{speaker.subrole}</p>
+        )}
 
         <a
           href={speaker.linkedin}
           aria-label={`${speaker.name} on LinkedIn`}
-          className="mt-3 inline-flex h-8 w-8 items-center justify-center rounded-full bg-light-blue text-blue transition-colors duration-200 hover:bg-blue hover:text-white"
+          className={`mt-3 inline-flex h-8 w-8 items-center justify-center rounded-full transition-colors duration-200 ${isGreen ? "bg-light-green text-green-dark hover:bg-green hover:text-white" : "bg-light-blue text-blue hover:bg-blue hover:text-white"}`}
         >
           <FaLinkedinIn className="text-sm" aria-hidden="true" />
         </a>

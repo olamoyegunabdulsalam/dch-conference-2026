@@ -1,4 +1,5 @@
 import { useState } from "react";
+import { Link } from "react-router-dom";
 import { FiMenu, FiX } from "react-icons/fi";
 import Logo from "./ui/Logo";
 import { NAV_LINKS, REGISTRATION_URL } from "../data/conferenceData";
@@ -11,18 +12,18 @@ export default function Navbar() {
   return (
     <header className="sticky top-0 z-50 border-b border-white/10 bg-navy/95 backdrop-blur supports-[backdrop-filter]:bg-navy/80">
       <nav className="mx-auto flex h-16 max-w-7xl items-center justify-between px-5 sm:px-6 lg:h-20 lg:px-8">
-        <Logo variant="light" />
+        <Logo />
 
         {/* Desktop links */}
         <ul className="hidden items-center gap-8 lg:flex">
           {NAV_LINKS.map((link) => (
             <li key={link.label}>
-              <a
-                href={link.href}
+              <Link
+                to={`/${link.href}`}
                 className="text-sm font-medium text-white/70 transition-colors duration-200 hover:text-white"
               >
                 {link.label}
-              </a>
+              </Link>
             </li>
           ))}
         </ul>
@@ -55,13 +56,13 @@ export default function Navbar() {
         <ul className="flex flex-col gap-1 px-5 py-4">
           {NAV_LINKS.map((link) => (
             <li key={link.label}>
-              <a
-                href={link.href}
+              <Link
+                to={`/${link.href}`}
                 onClick={handleLinkClick}
                 className="block rounded-md px-2 py-2.5 text-sm font-medium text-white/80 transition-colors hover:bg-white/5 hover:text-white"
               >
                 {link.label}
-              </a>
+              </Link>
             </li>
           ))}
           <li className="pt-2">

@@ -9,13 +9,17 @@ export default function RegistrationCTA() {
     <section className="bg-white px-5 pb-20 sm:px-6 sm:pb-24 lg:px-8">
       <div
         ref={ref}
-        className={`mx-auto max-w-6xl overflow-hidden rounded-3xl bg-gradient-to-br from-dark-blue via-navy to-navy px-6 py-10 shadow-xl transition-all duration-700 sm:px-10 sm:py-12 ${
+        className={`relative mx-auto max-w-6xl overflow-hidden rounded-3xl bg-gradient-to-br from-dark-blue via-navy to-navy px-6 py-10 shadow-xl transition-all duration-700 sm:px-10 sm:py-12 ${
           isInView ? "translate-y-0 opacity-100" : "translate-y-6 opacity-0"
         }`}
       >
+        <div
+          aria-hidden="true"
+          className="pointer-events-none absolute -bottom-16 -left-10 h-64 w-64 rounded-full bg-green/10 blur-[100px]"
+        />
         <div className="flex flex-col items-start gap-8 lg:flex-row lg:items-center lg:justify-between">
           <div className="flex items-start gap-4">
-            <span className="flex h-12 w-12 shrink-0 items-center justify-center rounded-full border-2 border-white/70 text-2xl text-white">
+            <span className="flex h-12 w-12 shrink-0 items-center justify-center rounded-full border-2 border-green/70 text-2xl text-green">
               <FiCheckCircle aria-hidden="true" />
             </span>
             <h2 className="font-display text-2xl font-extrabold leading-snug text-white sm:text-3xl">

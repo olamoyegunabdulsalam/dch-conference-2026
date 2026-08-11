@@ -29,16 +29,21 @@ export default function WhatToExpect() {
 function ExpectCard({ card, index }) {
   const [ref, isInView] = useInView();
   const Icon = ICONS[card.icon];
+  const isGreen = card.accent === "green";
 
   return (
     <div
       ref={ref}
-      className={`group rounded-2xl border border-white/10 bg-white/[0.03] p-6 transition-all duration-500 hover:-translate-y-1 hover:border-blue/40 hover:bg-white/[0.06] ${
-        isInView ? "translate-y-0 opacity-100" : "translate-y-6 opacity-0"
-      }`}
+      className={`group rounded-2xl border border-white/10 bg-white/[0.03] p-6 transition-all duration-500 hover:-translate-y-1 hover:bg-white/[0.06] ${
+        isGreen ? "hover:border-green/40" : "hover:border-blue/40"
+      } ${isInView ? "translate-y-0 opacity-100" : "translate-y-6 opacity-0"}`}
       style={{ transitionDelay: isInView ? `${index * 100}ms` : "0ms" }}
     >
-      <span className="flex h-12 w-12 items-center justify-center rounded-full bg-blue text-xl text-white transition-transform duration-300 group-hover:scale-110 group-hover:-rotate-6">
+      <span
+        className={`flex h-12 w-12 items-center justify-center rounded-full text-xl text-white transition-transform duration-300 group-hover:scale-110 group-hover:-rotate-6 ${
+          isGreen ? "bg-green" : "bg-blue"
+        }`}
+      >
         <Icon aria-hidden="true" />
       </span>
       <h3 className="mt-5 text-base font-bold text-white">{card.title}</h3>

@@ -1,20 +1,29 @@
+import { Link } from "react-router-dom";
 import { FiArrowRight } from "react-icons/fi";
 import { ABOUT_DCH } from "../data/conferenceData";
 
 export default function AboutDCH() {
   return (
     <div className="relative">
-      <span className="text-xs font-bold uppercase tracking-[0.2em] text-blue">{ABOUT_DCH.eyebrow}</span>
-      <h2 className="mt-3 font-display text-2xl font-extrabold text-navy sm:text-3xl">{ABOUT_DCH.heading}</h2>
-      <p className="mt-2 text-sm font-semibold text-blue">{ABOUT_DCH.tagline}</p>
-      <p className="mt-4 max-w-lg text-[15px] leading-relaxed text-slate-600">{ABOUT_DCH.description}</p>
+      <span className="text-xs font-bold uppercase tracking-[0.2em] text-blue">
+        {ABOUT_DCH.eyebrow}
+      </span>
+      <h2 className="mt-3 font-display text-2xl font-extrabold text-navy sm:text-3xl">
+        {ABOUT_DCH.heading}
+      </h2>
+      <p className="mt-2 text-sm font-semibold text-green-dark">
+        {ABOUT_DCH.tagline}
+      </p>
+      <p className="mt-4 max-w-lg text-[15px] leading-relaxed text-slate-600">
+        {ABOUT_DCH.description}
+      </p>
 
-      <a
-        href={ABOUT_DCH.learnMoreUrl}
-        className="mt-6 inline-flex items-center gap-2 rounded-lg border border-blue/30 px-6 py-3 text-sm font-semibold text-blue transition-colors duration-200 hover:bg-light-blue"
+      <Link
+        to="/about"
+        className="mt-6 inline-flex items-center gap-2 rounded-lg border border-green/30 px-6 py-3 text-sm font-semibold text-green-dark transition-colors duration-200 hover:bg-light-green"
       >
-        Join the community <FiArrowRight aria-hidden="true" />
-      </a>
+        Learn More About DCH <FiArrowRight aria-hidden="true" />
+      </Link>
 
       {/* Watermark — decorative only */}
       <span

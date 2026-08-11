@@ -1,29 +1,20 @@
+import { Routes, Route } from "react-router-dom";
 import Navbar from "./components/Navbar";
-import Hero from "./components/Hero";
-import Speakers from "./components/Speakers";
-import WhatToExpect from "./components/WhatToExpect";
-import EventDetails from "./components/EventDetails";
-import AboutDCH from "./components/AboutDCH";
-import RegistrationCTA from "./components/RegistrationCTA";
 import Footer from "./components/Footer";
+import ScrollToHash from "./components/ScrollToHash";
+import HomePage from "./pages/HomePage";
+import AboutPage from "./pages/AboutPage";
 
 function App() {
   return (
     <div className="min-h-screen bg-white">
+      <ScrollToHash />
       <Navbar />
       <main>
-        <Hero />
-        <Speakers />
-        <WhatToExpect />
-
-        <section id="details" className="bg-white py-20 sm:py-24">
-          <div className="mx-auto grid max-w-7xl grid-cols-1 gap-14 px-5 sm:px-6 lg:grid-cols-2 lg:gap-16 lg:px-8">
-            <EventDetails />
-            <AboutDCH />
-          </div>
-        </section>
-
-        <RegistrationCTA />
+        <Routes>
+          <Route path="/" element={<HomePage />} />
+          <Route path="/about" element={<AboutPage />} />
+        </Routes>
       </main>
       <Footer />
     </div>

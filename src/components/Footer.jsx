@@ -1,9 +1,21 @@
-import { FaLinkedinIn, FaFacebook } from "react-icons/fa6";
+import { Link } from "react-router-dom";
+import {
+  FaLinkedinIn,
+  FaInstagram,
+  FaXTwitter,
+  FaYoutube,
+} from "react-icons/fa6";
 import { FiMail, FiPhone, FiMapPin, FiArrowRight } from "react-icons/fi";
 import Logo from "./ui/Logo";
-import { CONFERENCE, NAV_LINKS, SOCIAL_LINKS, CONTACT, REGISTRATION_URL } from "../data/conferenceData";
+import {
+  CONFERENCE,
+  NAV_LINKS,
+  SOCIAL_LINKS,
+  CONTACT,
+  REGISTRATION_URL,
+} from "../data/conferenceData";
 
-const SOCIAL_ICONS = { FaLinkedinIn, FaFacebook };
+const SOCIAL_ICONS = { FaLinkedinIn, FaInstagram, FaXTwitter, FaYoutube };
 
 export default function Footer() {
   const quickLinks = NAV_LINKS.slice(0, 6);
@@ -14,17 +26,21 @@ export default function Footer() {
         <div className="grid grid-cols-1 gap-10 sm:grid-cols-2 lg:grid-cols-4 lg:gap-8">
           {/* Brand */}
           <div>
-            <Logo variant="light" />
+            <Logo />
             <p className="mt-4 text-sm text-white/50">{CONFERENCE.tagline}</p>
             <div className="mt-5 flex items-center gap-3">
-              {SOCIAL_LINKS.map((social) => {
+              {SOCIAL_LINKS.map((social, index) => {
                 const Icon = SOCIAL_ICONS[social.icon];
                 return (
                   <a
                     key={social.label}
                     href={social.href}
                     aria-label={social.label}
-                    className="flex h-9 w-9 items-center justify-center rounded-full border border-white/15 text-white/70 transition-colors duration-200 hover:border-blue hover:bg-blue hover:text-white"
+                    className={`flex h-9 w-9 items-center justify-center rounded-full border border-white/15 text-white/70 transition-colors duration-200 ${
+                      index % 2 === 1
+                        ? "hover:border-green hover:bg-green"
+                        : "hover:border-blue hover:bg-blue"
+                    } hover:text-white`}
                   >
                     <Icon className="text-sm" aria-hidden="true" />
                   </a>
@@ -39,11 +55,22 @@ export default function Footer() {
             <ul className="mt-4 flex flex-col gap-2.5">
               {quickLinks.map((link) => (
                 <li key={link.label}>
-                  <a href={link.href} className="text-sm text-white/55 transition-colors hover:text-white">
+                  <Link
+                    to={`/${link.href}`}
+                    className="text-sm text-white/55 transition-colors hover:text-white"
+                  >
                     {link.label}
-                  </a>
+                  </Link>
                 </li>
               ))}
+              <li>
+                <Link
+                  to="/about"
+                  className="text-sm text-white/55 transition-colors hover:text-white"
+                >
+                  About DCH (Full Story)
+                </Link>
+              </li>
             </ul>
           </div>
 
@@ -53,13 +80,19 @@ export default function Footer() {
             <ul className="mt-4 flex flex-col gap-3">
               <li className="flex items-center gap-2.5 text-sm text-white/55">
                 <FiMail className="shrink-0 text-blue" aria-hidden="true" />
-                <a href={`mailto:${CONTACT.email}`} className="hover:text-white">
+                <a
+                  href={`mailto:${CONTACT.email}`}
+                  className="hover:text-white"
+                >
                   {CONTACT.email}
                 </a>
               </li>
               <li className="flex items-center gap-2.5 text-sm text-white/55">
                 <FiPhone className="shrink-0 text-blue" aria-hidden="true" />
-                <a href={`tel:${CONTACT.phone.replace(/\s+/g, "")}`} className="hover:text-white">
+                <a
+                  href={`tel:${CONTACT.phone.replace(/\s+/g, "")}`}
+                  className="hover:text-white"
+                >
                   {CONTACT.phone}
                 </a>
               </li>
@@ -73,7 +106,9 @@ export default function Footer() {
           {/* Registration */}
           <div>
             <h3 className="text-sm font-bold text-white">Register Now</h3>
-            <p className="mt-4 text-sm text-white/55">Don't miss out on this transformative experience.</p>
+            <p className="mt-4 text-sm text-white/55">
+              Don't miss out on this transformative experience.
+            </p>
             <a
               href={REGISTRATION_URL}
               className="mt-4 inline-flex items-center gap-2 rounded-lg bg-blue px-5 py-2.5 text-sm font-semibold text-white transition-colors duration-200 hover:bg-bright-blue"
