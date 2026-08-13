@@ -8,8 +8,8 @@ export const CONFERENCE = {
   description:
     "Get ready for two days of practical conversations, career insights, and everything you need to become INTERVIEW READY.",
   dateShort: "18th – 19th September 2026",
-  format: "Online Event",
   platform: "Google Meet",
+  time: "7PM Prompt WAT (GMT+1)",
   organization: "David Career Hub (DCH)",
   organizationShort: "DCH",
   tagline: "Where Talent Meets Opportunities.",

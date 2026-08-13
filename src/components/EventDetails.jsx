@@ -1,7 +1,7 @@
 import {
   FiCalendar,
   FiCheckCircle,
-  FiMonitor,
+  FiClock,
   FiVideo,
   FiArrowRight,
 } from "react-icons/fi";
@@ -21,8 +21,8 @@ export default function EventDetails() {
             text={CONFERENCE.dateShort}
           />
           <DetailRow
-            icon={<FiMonitor aria-hidden="true" />}
-            text={CONFERENCE.format}
+            icon={<FiClock aria-hidden="true" />}
+            text={CONFERENCE.time}
           />
           <DetailRow
             icon={<FiVideo aria-hidden="true" />}

@@ -5,6 +5,7 @@ import {
   FiVideo,
   FiArrowRight,
   FiArrowDown,
+  FiClock,
 } from "react-icons/fi";
 import { CONFERENCE, REGISTRATION_URL } from "../data/conferenceData";
 
@@ -73,13 +74,13 @@ export default function Hero() {
               text={CONFERENCE.dateShort}
             />
             <InfoItem
-              icon={<FiMonitor aria-hidden="true" />}
-              text={CONFERENCE.format}
+              icon={<FiVideo aria-hidden="true" />}
+              text={CONFERENCE.platform}
               divider
             />
             <InfoItem
-              icon={<FiVideo aria-hidden="true" />}
-              text={CONFERENCE.platform}
+              icon={<FiClock aria-hidden="true" />}
+              text={CONFERENCE.time}
               divider
             />
           </div>
@@ -91,36 +92,17 @@ export default function Hero() {
           style={{ animationDelay: "150ms" }}
         >
           <div className="relative aspect-[4/5] w-full max-w-md overflow-hidden rounded-3xl border border-white/10 bg-gradient-to-br from-[#0B1F45] via-[#0A1730] to-[#020B1D] shadow-2xl sm:aspect-[5/6] lg:mx-auto">
-            {/* Stage-light rays — decorative */}
-            <div aria-hidden="true" className="absolute inset-0 opacity-70">
-              <div className="absolute left-1/2 top-0 h-full w-40 -translate-x-1/2 -skew-x-6 bg-gradient-to-b from-blue/25 via-blue/5 to-transparent" />
-              <div className="absolute left-[30%] top-0 h-full w-24 -translate-x-1/2 skew-x-6 bg-gradient-to-b from-bright-blue/15 via-transparent to-transparent" />
-              <div className="absolute left-[70%] top-0 h-full w-24 -translate-x-1/2 -skew-x-3 bg-gradient-to-b from-bright-blue/15 via-transparent to-transparent" />
-            </div>
-
-            {/* Audience silhouette row */}
-            <div
-              aria-hidden="true"
-              className="absolute inset-x-0 bottom-0 h-1/3 bg-gradient-to-t from-black/70 to-transparent"
-            />
-
-            <div className="relative flex h-full flex-col items-center justify-center px-8 text-center">
-              <span className="text-2xl font-semibold uppercase tracking-[0.3em] text-white/50">
-                DCH
-              </span>
-              <span className="mt-2 font-display text-3xl font-extrabold uppercase leading-tight text-white sm:text-4xl">
-                Conference
-              </span>
-              <span className="font-display text-3xl font-extrabold uppercase leading-tight text-blue sm:text-4xl">
-                2026
-              </span>
-            </div>
+              <img
+                src="images/hero-flyer.jpg"
+                alt="Conference flyer"
+                className="h-full w-full object-cover"
+              />
           </div>
 
           {/* Save the date badge */}
           <div
             aria-hidden="false"
-            className="animate-float absolute -bottom-6 -left-4 flex h-28 w-28 rotate-[-8deg] flex-col items-center justify-center rounded-full border-2 border-dashed border-green/70 bg-blue text-center shadow-xl sm:h-32 sm:w-32"
+            className="animate-float absolute -bottom-6 -left-4 flex h-18 w-18 rotate-[-8deg] flex-col items-center justify-center rounded-full border-2 border-dashed border-green/70 bg-blue text-center shadow-xl sm:h-22 sm:w-22"
           >
             <span className="font-display text-[11px] font-bold uppercase leading-tight text-white sm:text-xs">
               Save
