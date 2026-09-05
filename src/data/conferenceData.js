@@ -1,4 +1,4 @@
-export const REGISTRATION_URL = "https://forms.gle/VKhqNrLzjGArcd7V6";
+export const REGISTRATION_URL = "https://form.jotform.com/262453806767063";
 
 export const CONFERENCE = {
   eyebrow: "DCH CONFERENCE 2026",
@@ -180,6 +180,17 @@ export const ABOUT_PAGE = {
       "Sometimes, what you need is the right information, preparation, positioning, visibility, and access. That is what David Career Hub exists to help you build.",
     tagline: "David Career Hub — Where Talent Meets Opportunities.",
   },
+};
+
+export const ASK_HR = {
+  eyebrow: "Ask Before You Arrive",
+  title: "Got a Burning Question for HR?",
+  description:
+    "Maybe it's about why your CV keeps getting ghosted, what recruiters actually look for, or that one interview question that always throws you off.",
+  instruction: "Drop it here before the big day and our HR panel will tackle it live:",
+  deadlineNote: "Submit before DCH Conference 2026: Interview Ready even kicks off.",
+  closingNote: "No question is too small. This is your chance to walk in already knowing what you need to know.",
+  formUrl: "https://form.jotform.com/262454255650053",
 };
 
 export const SOCIAL_LINKS = [
