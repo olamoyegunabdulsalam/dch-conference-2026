@@ -4,7 +4,7 @@ import WhyThisConference from "../components/WhyThisConference";
 import WhoIsItFor from "../components/WhoIsItFor";
 import Takeaways from "../components/Takeaways";
 import Speakers from "../components/Speakers";
-import AskHr from "../components/AskHr";
+import AskHR from "../components/AskHr";
 import Schedule from "../components/Schedule";
 import EventDetails from "../components/EventDetails";
 import AboutDCH from "../components/AboutDCH";
@@ -19,7 +19,7 @@ export default function HomePage() {
       <WhoIsItFor />
       <Takeaways />
       <Speakers />
-      <AskHr/>
+      <AskHR/>
       <Schedule />
 
       <section id="details" className="bg-white py-20 sm:py-24">
