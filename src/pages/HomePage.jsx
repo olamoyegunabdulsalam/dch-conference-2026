@@ -4,7 +4,7 @@ import WhyThisConference from "../components/WhyThisConference";
 import WhoIsItFor from "../components/WhoIsItFor";
 import Takeaways from "../components/Takeaways";
 import Speakers from "../components/Speakers";
-import AskHR from "../components/AskHr";
+import AskHR from "../components/AskHR";
 import Schedule from "../components/Schedule";
 import EventDetails from "../components/EventDetails";
 import AboutDCH from "../components/AboutDCH";
